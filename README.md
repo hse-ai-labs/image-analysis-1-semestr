@@ -2,6 +2,15 @@
 
 Курс по анализу изображений (1 семестр).
 
+## Записи лекций
+
+- **Лекция 11:** [Google Drive](https://drive.google.com/file/d/11JMIOvuajvldurtTfWay_zzIDsAggD_I/view?usp=sharing). Остальные записи подгрузим чуть позже.
+
+## Экзамен
+
+- **Вопросы для студентов:** [`exam/EXAM_QUESTIONS.md`](./exam/EXAM_QUESTIONS.md)
+- **Таблица сдачи ДЗ и оценки за экзамен:** [Google Sheets](https://docs.google.com/spreadsheets/d/1nLl5uvxkUq_I5LH_Bc0tSUCZw-6BqqzmKtHUfLGLG84/edit?usp=sharing)
+
 ## План лекций
 
 Курс состоит из 13 лекций, разбитых на четыре блока. Слайды появляются в папках `1/`, `2/`, … по мере занятий.
@@ -30,7 +39,7 @@
 | № | Лекция | Слайды |
 |---|---|---|
 | 10 | Текстура, глобальные дескрипторы, PCA | [L10.pdf](./10/L10.pdf) |
-| 11 | Классическое распознавание и детекция | — |
+| 11 | Классическое распознавание и детекция | [L11.pdf](./11/L11.pdf) |
 
 **Блок IV. Обратные задачи и мост к глубокому обучению**
 
@@ -97,6 +106,11 @@
 
 - **Лекция:** [`L10.pdf`](./10/L10.pdf)
 - **Ноутбук практики:** [`09_texture_descriptors_pca.ipynb`](./10/09_texture_descriptors_pca.ipynb)
+
+### [11. Классическое распознавание и детекция](./11/)
+
+- **Лекция:** [`L11.pdf`](./11/L11.pdf)
+- **Видео лекции:** [Google Drive](https://drive.google.com/file/d/11JMIOvuajvldurtTfWay_zzIDsAggD_I/view?usp=sharing)
 
 ## Домашние задания
 

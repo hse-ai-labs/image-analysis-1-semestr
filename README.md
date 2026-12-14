@@ -88,7 +88,6 @@
 
 - **Лекция:** [`L07.pdf`](./7/L07.pdf)
 - **Ноутбук семинара:** [`7_seminar_geometry_homography_ransac_student.ipynb`](./7/7_seminar_geometry_homography_ransac_student.ipynb)
-- **Задача по желанию:** [`task_seminar_07.zip`](./7/task_seminar_07.zip)
 
 ### [8. Сегментация изображений](./8/)
 
